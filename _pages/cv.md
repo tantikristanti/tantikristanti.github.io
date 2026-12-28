@@ -9,16 +9,10 @@ redirect_from:
 ## SUMMARY
 
 AI Engineer specializing in Natural Language Processing (NLP), with six years of R&D engineering experience at INRIA, focusing on data pipeline development, information extraction, and data quality management across diverse research domains, particularly healthcare. 
-
 Currently joining Inserm (The French National Institute of Health and Medical Research) as a Data Manager to oversee data collection and quality assurance for a pediatric cohort study. 
-
 Proficient in Java, Python, R, and SQL, with a solid understanding of GDPR requirements, Health Data Hosting (HDS) regulations, and data quality assurance frameworks.
 
-[*Ingénieur en intelligence artificielle spécialisé en traitement automatique du langage naturel (TALN), avec six ans d’expérience en ingénierie R&D à l’INRIA, axée sur le développement de pipelines de données, l’extraction d’informations et la gestion de la qualité des données dans divers domaines de recherche, notamment celui de la santé.
-
-Je rejoins actuellement l’Inserm (Institut national de la santé et de la recherche médicale) en tant que Data Manager, avec pour mission de superviser la collecte des données et d’assurer leur qualité dans le cadre d’une étude de cohorte pédiatrique.
-
-Je maîtrise les langages Java, Python, R et SQL, et possède une bonne connaissance des exigences du Règlement général sur la protection des données (RGPD), de la réglementation relative à l’Hébergement de données de santé (HDS), ainsi que des dispositifs de contrôle et d’assurance qualité des données.*]
+[*Ingénieur en intelligence artificielle spécialisé en traitement automatique du langage naturel (TALN), avec six ans d’expérience en ingénierie R&D à l’INRIA, axée sur le développement de pipelines de données, l’extraction d’informations et la gestion de la qualité des données dans divers domaines de recherche, notamment celui de la santé. Je rejoins actuellement l’Inserm (Institut national de la santé et de la recherche médicale) en tant que Data Manager, avec pour mission de superviser la collecte des données et d’assurer leur qualité dans le cadre d’une étude de cohorte pédiatrique. Je maîtrise les langages Java, Python, R et SQL, et possède une bonne connaissance des exigences du Règlement général sur la protection des données (RGPD), de la réglementation relative à l’Hébergement de données de santé (HDS), ainsi que des dispositifs de contrôle et d’assurance qualité des données.*]
 
 ---
 
