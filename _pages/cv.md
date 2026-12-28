@@ -8,9 +8,9 @@ redirect_from:
 ---
 ## SUMMARY
 
-Data Manager with 6 years of experience in R&D engineering at INRIA, specializing in data pipelines, information extraction, and data quality management across various research domains, including healthcare. Currently joining Inserm to oversee data collection and quality assurance for a pediatric cohort study. Strong command of Java, Python, R, and SQL, with working knowledge of General Data Protection Regulation (GDPR) and Health Data Hosting (HDS) compliance and quality-control systems.
+Data Manager with 6 years of experience in R&D engineering at INRIA, specializing in data pipelines, information extraction, and data quality management across various research domains, including healthcare. Currently joining Inserm (The French National Institute of Health and Medical Research) to oversee data collection and quality assurance for a pediatric cohort study. Strong command of Java, Python, R, and SQL, with working knowledge of General Data Protection Regulation (GDPR) and Health Data Hosting (HDS) compliance and quality-control systems.
 
-[*Data Manager avec 6 ans d'expérience en ingénierie R&D à l'INRIA, spécialisée dans les pipelines de données, l'extraction d'informations et la qualité des données dans plusieurs domaines de recherche, y compris la santé. Rejoint actuellement l'Inserm, en charge de la collecte et de la qualité des données dans le cadre d’une étude de cohorte pédiatrique. Maîtrise solide de Java, Python, R et SQL, ainsi qu’une bonne connaissance des exigences réglementaires liées au Règlement général sur la protection des données (RGPD) et à l'hébergement de données de santé (HDS), et des processus de contrôle qualité.*]
+[*Data Manager avec 6 ans d'expérience en ingénierie R&D à l'INRIA, spécialisée dans les pipelines de données, l'extraction d'informations et la qualité des données dans plusieurs domaines de recherche, y compris la santé. Rejoint actuellement l'Inserm (Institut national de la santé et de la recherche médicale), en charge de la collecte et de la qualité des données dans le cadre d’une étude de cohorte pédiatrique. Maîtrise solide de Java, Python, R et SQL, ainsi qu’une bonne connaissance des exigences réglementaires liées au Règlement général sur la protection des données (RGPD) et à l'hébergement de données de santé (HDS), et des processus de contrôle qualité.*]
 
 ---
 
