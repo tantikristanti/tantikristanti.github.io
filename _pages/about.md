@@ -6,9 +6,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
+Data Manager and NLP specialist with 6 years of R&D engineering experience at INRIA, currently joining Inserm to oversee data collection and quality for a pediatric cohort study. Natural Language Processing and large language models (LLMs) are the core of my work: I design and deploy intelligent systems that turn unstructured text (scientific literature, clinical reports, health records) into structured, usable data.
 
-Results-driven AI Engineer specializing in Natural Language Processing (NLP). My work focuses on developing intelligent and adaptable solutions by leveraging large language models (LLMs) across various applications, tasks, and domains. 
-
-I’ve gained extensive experience through both higher education research and collaborative project environments, building a strong skillset in NLP development, deployment, and optimization. I'm passionate about creating applications that solve real-world problems and have a positive impact on users.
-
-
+This focus on NLP and LLMs has been built through both academic research and collaborative project environments, and applied across multiple research domains, including healthcare. Around this core, I have developed a strong skillset in data pipelines, information extraction, data quality control, and the deployment of intelligent applications. I am passionate about building robust, well-documented data systems that solve real-world problems and support scientific research with reliable, high-quality data.

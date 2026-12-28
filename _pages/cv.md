@@ -6,43 +6,27 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-## Education
+## SUMMARY
 
-### Master in Language and Computer Science
+Data Manager with 6 years of experience in R&D engineering at INRIA, specializing in data pipelines, information extraction, and data quality management across various research domains, including healthcare. Currently joining Inserm to oversee data collection and quality assurance for a pediatric cohort study. Strong command of Java, Python, R, and SQL, with working knowledge of General Data Protection Regulation (GDPR) and Health Data Hosting (HDS) compliance and quality-control systems.
 
-**[Sorbonne Université](https://www.sorbonne-universite.fr/)**, France
-
-- Specialization: Language and Computer Science [*Langue et Informatique*]
-- Focus areas: Literature, Philology, Linguistics [*Littérature, Philologie, Linguistique*]
-- Field of study: Arts, Humanities, Languages [*Arts, Lettres, Langues*]
-- Master 2 Thesis: 
-  
-  ***Enhancement of a Named Entity Recognition and Disambiguation (NERD) system*** [*Enrichissement d’un système de reconnaissance et de désambiguïsation d’entités nommées*]
-
-- Master 1 Thesis:
-
-  ***Semantic annotation and ontology population based on an autism corpus*** [*Annotation sémantique et peuplement d’ontologie à partir du corpus sur l'autisme*]
+[*Data Manager avec 6 ans d'expérience en ingénierie R&D à l'INRIA, spécialisée dans les pipelines de données, l'extraction d'informations et la qualité des données dans plusieurs domaines de recherche, y compris la santé. Rejoint actuellement l'Inserm, en charge de la collecte et de la qualité des données dans le cadre d’une étude de cohorte pédiatrique. Maîtrise solide de Java, Python, R et SQL, ainsi qu’une bonne connaissance des exigences réglementaires liées au Règlement général sur la protection des données (RGPD) et à l'hébergement de données de santé (HDS), et des processus de contrôle qualité.*]
 
 ---
 
-### Master in Informatics
+## EXPERIENCE
 
-**[Bandung Institute of Technology (ITB)](https://itb.ac.id/en/)**, Indonesia
+### Data Manager
 
-- Specialization: Information Systems
-- Focus areas: Informatics
-- Field of study: Engineering
-- Thesis:
+**[INSERM - The French National Institute of Health and Medical Research](https://www.inserm.fr/) ([OPPaLE](https://cress-umr1153.fr/fr/teams/oppale/) Team under the Centre for Research in Epidemiology and Statistics (CRESS))** — Paris, France
 
-  ***Enterprise Integration for Academic and Financial Functions***
+*[Present]*
 
 ---
-
-## Professional Experience
 
 ### Research & Development Engineer
 
-**[INRIA](https://www.inria.fr/en) ([ALMAnaCH](https://almanach.inria.fr/index-en.html) Team)** — Paris, France
+**[INRIA - The French National Institute for Research in Digital Science and Technology](https://www.inria.fr/en) ([ALMAnaCH](https://almanach.inria.fr/index-en.html) Team)** — Paris, France
 
 *[Nov 2017 – Apr 2023]*
 
@@ -65,9 +49,52 @@ redirect_from:
 - Conducted research in text classification, clustering, and educational data mining.
 - Supervised student projects and academic research.
 
+**Best Faculty Member (Lecturer)**
+
+- 🏆 Awarded for outstanding academic performance (2008–2009) — 07/08/2009
+
 ---
 
-## Technical Skills
+## EDUCATION
+
+### Master in Language and Computer Science
+
+**[Sorbonne Université](https://www.sorbonne-universite.fr/)**, France
+
+- Specialization: Language and Computer Science [*Langue et Informatique*]
+- Focus areas: Literature, Philology, Linguistics [*Littérature, Philologie, Linguistique*]
+- Field of study: Arts, Humanities, Languages [*Arts, Lettres, Langues*]
+- Master 2 Thesis:
+
+  ***Enhancement of a Named Entity Recognition and Disambiguation (NERD) system*** [*Enrichissement d’un système de reconnaissance et de désambiguïsation d’entités nommées*]
+- Master 1 Thesis:
+
+  ***Semantic annotation and ontology population based on an autism corpus*** [*Annotation sémantique et peuplement d’ontologie à partir du corpus sur l'autisme*]
+
+---
+
+### Master in Informatics
+
+**[Bandung Institute of Technology (ITB)](https://itb.ac.id/en/)**, Indonesia
+
+- Specialization: Information Systems
+- Focus areas: Informatics
+- Field of study: Engineering
+- Thesis:
+
+  ***Enterprise Integration for Academic and Financial Functions***
+
+---
+
+## LANGUAGES
+
+- French — Fluent
+- English — Fluent
+- Indonesian — Native
+
+---
+
+## SKILLS
 
 ### Programming
 
@@ -177,25 +204,26 @@ redirect_from:
 
 ---
 
-## Languages
+## CERTIFICATIONS
 
-- French — Fluent
-- English — Fluent
-- Indonesian — Native
+- Google Cloud Skill Badges: [link](https://www.skills.google/public_profiles/88287e35-3a48-49c7-9de7-26904b9d87ec)
+- Credly badges: [link](https://www.credly.com/users/tanti-kristanti/badges/credly)
 
----
-
-## 🏆 Academic Honors
-
-**Best Faculty Member (Lecturer)**
-
-[Maranatha Christian University](https://www.maranatha.edu/en/) — 07/08/2009
-
-- Awarded for outstanding academic performance (2008–2009)
+<ul>{% for post in site.certifications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
 
 ---
 
-## Research Projects
+## TRAINING & WORKSHOPS
+
+<ul>{% for post in site.training reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+
+---
+
+## RESEARCH PROJECTS
 
 ### Lecturer Portal with Text Classification
 
@@ -215,27 +243,7 @@ redirect_from:
 
 ---
 
-## Certifications
-
- - Google Cloud Skill Badges: [link](https://www.skills.google/public_profiles/88287e35-3a48-49c7-9de7-26904b9d87ec)
-
- - Credly badges: [link](https://www.credly.com/users/tanti-kristanti/badges/credly)
-
-<ul>{% for post in site.certifications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-
----
-
-## Training & Workshops
-
-<ul>{% for post in site.training reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-
----
-
-## Publications
+## PUBLICATIONS
 
 <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
@@ -243,7 +251,7 @@ redirect_from:
 
 ---
 
-## Teaching
+## TEACHING
 
 <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
@@ -251,7 +259,7 @@ redirect_from:
 
 ---
 
-## Administrative Roles
+## ADMINISTRATIVE ROLES
 
 <ul>{% for post in site.roles reversed %}
     {% include archive-single-cv.html %}
